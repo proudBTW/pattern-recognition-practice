@@ -11,6 +11,7 @@
 
 ## Структура репозиторію
 
+- `classification-mini-project/` - мініпроєкт практичних робіт 4-7 (власні `data/`, `notebooks/`, `models/`, `reports/`, `README.md`);
 - `notebooks/` - Google Colab і Jupyter Notebook;
 - `data/` - навчальні набори даних;
 - `reports/` - звіти та додаткові матеріали;
@@ -22,6 +23,7 @@
 1. Google Colab, GitHub і перше знайомство з даними.
 2. Дослідницький аналіз і підготовка даних.
 3. Перша модель і базове оцінювання якості.
+4. Мініпроєкт «Порівняння класичних моделей класифікації» (практичні роботи 4-7, папка `classification-mini-project/`).
 
 ## Практична робота 1
 
@@ -84,3 +86,24 @@
 Модель збережено у `models/iris_decision_tree.joblib`, таблицю метрик - у `reports/model_metrics.csv`.
 
 [Відкрити Notebook](notebooks/PR03_Polonskyi_Artem.ipynb)
+
+## Практичні роботи 4-7
+
+**Тема:** Порівняння класичних моделей класифікації (набір Heart Disease, бінарна класифікація).
+
+Виконано в одному Notebook:
+
+- підготовку даних у `Pipeline` без витоку інформації (`ColumnTransformer`, імпутація, масштабування, one-hot);
+- логістичну регресію з L1/L2-регуляризацією та порівняння зі стандартизацією й без неї;
+- k-NN, Gaussian Naive Bayes, LDA і QDA;
+- лінійну та RBF-SVM з `GridSearchCV`;
+- порівняння за стратифікованою крос-валідацією, вибір фінальної моделі до відкриття test;
+- одноразове тестування, аналіз помилок і збереження всього Pipeline.
+
+### Основні результати
+
+| Фінальна модель | CV F1 | Test F1 | Test ROC AUC |
+|---|---:|---:|---:|
+| Logistic Regression (L2, C=10) | 0.836 | 0.862 | 0.962 |
+
+[Відкрити README мініпроєкту](classification-mini-project/README.md) · [Відкрити Notebook](classification-mini-project/notebooks/PR04_Polonskyi_Artem.ipynb)
