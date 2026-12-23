@@ -21,6 +21,7 @@
 
 1. Google Colab, GitHub і перше знайомство з даними.
 2. Дослідницький аналіз і підготовка даних.
+3. Перша модель і базове оцінювання якості.
 
 ## Практична робота 1
 
@@ -56,3 +57,30 @@
 `reports/class_mapping.json`, `reports/figures/correlation_matrix.png`.
 
 [Відкрити Notebook](notebooks/PR02_Polonskyi_Artem.ipynb)
+
+## Практична робота 3
+
+**Тема:** Перша модель і базове оцінювання якості.
+
+У роботі виконано:
+
+- формування навчальної й тестової вибірок;
+- побудову DummyClassifier;
+- побудову дерева рішень;
+- отримання прогнозів;
+- розрахунок accuracy, precision, recall і F1-міри;
+- порівняння результатів на train і test;
+- побудову матриці помилок;
+- аналіз помилкових прогнозів;
+- збереження навченої моделі.
+
+### Основні результати
+
+| Модель | Accuracy test | F1-macro test |
+|---|---:|---:|
+| DummyClassifier | 0.333 | 0.167 |
+| DecisionTree | 0.933 | 0.933 |
+
+Модель збережено у `models/iris_decision_tree.joblib`, таблицю метрик - у `reports/model_metrics.csv`.
+
+[Відкрити Notebook](notebooks/PR03_Polonskyi_Artem.ipynb)
