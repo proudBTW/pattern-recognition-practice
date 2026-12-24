@@ -64,5 +64,5 @@ Test (один раз): Accuracy = 0.8689, Precision = 0.8333, Recall = 0.8929, 
 
 ## Запуск
 
-Відкрити `notebooks/PR04_Polonskyi_Artem.ipynb` у Google Colab і послідовно виконати всі комірки (Runtime → Run all). Файл `heart_disease.csv` вбудовано в Notebook, Google Drive не потрібен.
+Відкрити `notebooks/PR04_Polonskyi_Artem.ipynb` у Google Colab і послідовно виконати всі комірки (Runtime -> Run all). Файл `heart_disease.csv` вбудовано в Notebook, Google Drive не потрібен.
 Версії, з якими виконано: Python 3.13, scikit-learn 1.6.1, pandas 2.2.3.
